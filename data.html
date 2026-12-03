@@ -4,16 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Info - Barotrauma</title>
-    <!-- AOS plugin css is here so scroll animation can work on data page too -->
+    <title>Info - Barotrauma Web</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
 </head>
-
 
 <body>
     <header>
-        <img class="navPhoto" src="images/logo.png" alt="logo">
+        <img class="navPhoto" src="assets/images/barotrauma-logo.png" alt="Barotrauma logo">
         <nav>
             <a class="navigation" href="index.html">Home</a>
             <a class="navigation" href="about.html">About</a>
@@ -22,8 +20,6 @@
     </header>
 
     <main>
-        <!--======================DATA PAGE SECTION 1=============================-->
-        <!-- Main programming page intro. More JS functions will be added in next steps -->
         <section id="dataIntro" data-aos="fade-up">
             <h1>Submarine Data Board</h1>
             <p>
@@ -31,11 +27,8 @@
             </p>
         </section>
 
-        <!--======================DATA PAGE SECTION 2=============================-->
-        <!-- This form is connected with JS step 8, here I add/search/sort submarine data -->
         <section id="dataControls" data-aos="fade-up">
             <h2>Add / Search / Sort</h2>
-            <!---->
             <form id="submarineForm" class="dataForm">
                 <label>
                     Name
@@ -85,17 +78,13 @@
                         <option value="crewDesc">Crew high-low</option>
                     </select>
                 </label>
-                <!--to return all data from the beginning-->
                 <button class="reactorButton" id="resetSubmarineData" type="button">Reset Data</button>
             </div>
         </section>
 
-        <!--======================DATA PAGE SECTION 3=============================-->
-        <!-- JS puts calculated information here. This is for assignment extra feature -->
         <section id="dataStats" data-aos="fade-up">
             <h2>Submarine Stats</h2>
             <div class="statsBox">
-                <!---->
                 <p>Total Submarines: <span id="totalSubmarines">0</span></p>
                 <p>Average Danger: <span id="averageDanger">0</span></p>
                 <p>Average Crew: <span id="averageCrew">0</span></p>
@@ -103,47 +92,43 @@
             </div>
         </section>
 
-        <!--======================DATA PAGE SECTION 4=============================-->
-        <!-- Handlebars takes my array from JS and puts cards into submarineOutput -->
         <section id="submarineList" data-aos="fade-up">
             <h2>Submarines</h2>
             <div id="submarineOutput"></div>
 
-
-            <!-- Look JS line 163 -->
             <script id="submarineTemplate" type="text/x-handlebars-template">
                 {{#if hasSubmarines}}
-                <div class="dataCards">
-                    {{#each submarines}}
-                    <div class="dataCard">
-                        <h3>{{name}}</h3>
-                        <p><b>Class:</b> {{subClass}}</p>
-                        <p><b>Tier:</b> {{tier}}</p>
-                        <p><b>Crew Need:</b> {{crew}}</p>
-                        <p><b>Danger:</b> {{danger}} / 10</p>
-                        <p>{{note}}</p>
+                    <div class="dataCards">
+                        {{#each submarines}}
+                            <div class="dataCard">
+                                <h3>{{name}}</h3>
+                                <p><b>Class:</b> {{subClass}}</p>
+                                <p><b>Tier:</b> {{tier}}</p>
+                                <p><b>Crew Need:</b> {{crew}}</p>
+                                <p><b>Danger:</b> {{danger}} / 10</p>
+                                <p>{{note}}</p>
 
-                        <!--Here adding ID directly into my button. Handelbar do it directly-->
-                        <button class="warningButton deleteSubmarineButton" type="button" data-id="{{id}}">Delete</button>
+                                <button class="warningButton deleteSubmarineButton" type="button" data-id="{{id}}">Delete</button>
+                            </div>
+                        {{/each}}
                     </div>
-                    {{/each}}
-                </div>
                 {{else}}
-                <p class="emptyDataMessage">No submarines found.</p>
+                    <p class="emptyDataMessage">No submarines found.</p>
                 {{/if}}
             </script>
         </section>
-
     </main>
 
     <footer>
-        <p><a href="https://safrolo.com/" target="_blank" rel="noopener noreferrer">Safrolomancer</a> | <a href="https://github.com/Safrolomancer" target="_blank" rel="noopener noreferrer">GitHub</a> | JavaScript Assignment Matvii Krylov 20118691</p>
+        <p>
+            <a href="https://github.com/Safrolomancer" target="_blank" rel="noopener noreferrer">GitHub</a> |
+            JavaScript Assignment Matvii Krylov
+        </p>
     </footer>
-    <!-- Referenced to [ Week 6 ] Lab number 2. Needed for data page Handlebars render -->
+    <!-- Handlebars reference from Week 6, Lab 2. -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/handlebars.js/4.7.8/handlebars.min.js"></script>
-    <!-- AOS plugin js. My script.js starts it if window.AOS exists -->
     <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
-    <script src="js/script.js"></script>
+    <script src="assets/js/script.js"></script>
 </body>
 
 </html>

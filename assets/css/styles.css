@@ -1,5 +1,4 @@
-/*=========== - Text - Font - ===================*/
-/* ===================== ALL PAGES - Colours and reset ===================== */
+/* Colors and reset */
 :root {
     --os-blue: #163f4a;
     --os-cyan: #071314;
@@ -15,26 +14,14 @@
     box-sizing: border-box;
 }
 
-/*============================ - Body - =================================*/
-/* ===================== ALL PAGES - Text and body ===================== */
 body {
     margin: 0;
     min-height: 100vh;
     background-color: var(--os-cyan);
     background-image:
-        /* lines direction to the right */
         linear-gradient(rgba(255, 255, 255, 0.2) 1px, transparent 1px),
-        /* lines direction to down */
         linear-gradient(90deg, rgba(255, 255, 255, 0.2) 1px, transparent 1px);
     background-size: 28px 28px;
-
-    /* background-image: url("../images/backphoto.jpg");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    Do not change ; make view point = hight of page window 8
-    min-height: 100vh; */
-
     color: var(--os-black);
     font-family: "Courier New", Courier, monospace;
     display: flex;
@@ -58,8 +45,7 @@ p {
     line-height: 1.4;
 }
 
-/*============= - Header - ======================*/
-/* ===================== ALL PAGES - Header and navigation ===================== */
+/* Header and navigation */
 header {
     border: 4px solid var(--os-black);
     border-left: 0;
@@ -70,14 +56,9 @@ header {
     gap: 14px;
     padding: 8px;
     width: 100%;
-    /* Do not change. Not breaking border for nav */
-
-    /*Why do I have infinit amount of phtos here?
-    background-image: url("../images/updHeader.jpeg"); */
 }
 
 nav {
-    /* Do not change. Take all space fro left*/
     margin-left: auto;
     display: flex;
     flex-wrap: wrap;
@@ -85,7 +66,6 @@ nav {
     gap: 10px;
 }
 
-/* Adjust here if I need to change the size of header, because now it is limited only by width of photo*/
 .navPhoto {
     width: 170px;
     min-width: 120px;
@@ -94,7 +74,6 @@ nav {
     border: 2px solid var(--os-white);
 }
 
-/*============= - Navigation buttons - ======================*/
 .navigation {
     color: var(--os-white);
     background-color: var(--os-cyan);
@@ -112,16 +91,12 @@ nav {
 }
 
 main {
-    /*Do not change. In combination with 
-    body - display: flex; 
-    flex-direction: column;
-    keep footer always on bottom*/
+    /* Fill the available height to keep the footer at the bottom. */
     flex: 1;
     width: min(1100px, calc(100% - 28px));
     margin: 18px auto;
 }
 
-/*=================FOOTER=======================*/
 footer {
     text-align: center;
     border: 4px solid var(--os-black);
@@ -140,8 +115,7 @@ footer a {
     color: var(--os-white);
 }
 
-/* ===================== Section - 1 - index.html ====================*/
-/* ===================== index.html - Common panel style for sections ===================== */
+/* Home panels */
 #homeBarotrauma,
 #reactorCheck,
 #crew,
@@ -154,7 +128,6 @@ footer a {
     box-shadow: 8px 8px 0 var(--os-shadow);
 }
 
-/* These labels make sections look like simple OS windows. */
 #homeBarotrauma::before,
 #reactorCheck::before,
 #crew::before,
@@ -185,8 +158,7 @@ footer a {
     content: "WARNING.TXT";
 }
 
-/* do not change [ UI ] */
-/* ===================== index.html - Section 1 typeText from JS ===================== */
+/* Typing effect */
 #typeEffect {
     min-height: 120px;
     margin: 12px 0;
@@ -197,8 +169,7 @@ footer a {
     text-align: left;
 }
 
-/* ===================== Section - 2 - REACTOR - index.html ====================*/
-/* ===================== index.html - Section 2 Reactor Check from JS ===================== */
+/* Reactor check */
 .reactorMeter {
     width: 100%;
     height: 30px;
@@ -231,8 +202,7 @@ footer a {
     background-color: var(--os-yellow);
 }
 
-/* ===================== Section - 3 - index.html ====================*/
-/* ===================== index.html - Section 3 Crew Cards from Handlebars ===================== */
+/* Crew cards */
 .cardsUI {
     display: flex;
     flex-wrap: wrap;
@@ -258,7 +228,6 @@ footer a {
     overflow: hidden;
 }
 
-/* This top line makes card look like simple crew file window */
 .crewCardHeader {
     display: flex;
     justify-content: space-between;
@@ -278,7 +247,7 @@ footer a {
     color: var(--os-green);
 }
 
-/* Frame is separate so all photos sit in same place and card does not jump */
+/* Keep the portrait area consistent across the cards. */
 .crewPhotoFrame {
     min-height: 230px;
     background-color: var(--os-black);
@@ -315,7 +284,6 @@ footer a {
     font-size: 16px;
 }
 
-/* Role has its own box because this is important information in card */
 .crewRole {
     padding: 8px;
     color: var(--os-yellow);
@@ -344,24 +312,23 @@ footer a {
 }
 
 .crewCard:hover {
-    transform: scale(1.04); /* adjust if changing zoom of cards when pointing */
+    transform: scale(1.04);
 }
 
-/* ===================== Section - 4 - index.html ====================*/
-/* ===================== index.html - Section 4 Warning accordion from JS ===================== */
+/* Warning accordion */
 #textWarning {
     margin-left: 5%;
     margin-right: 5%;
 }
 
-/* ! DO NOT TOUCH ! Related to JS section 3 accordion.  */
+/* Animate max-height when JavaScript toggles the open class. */
 .content {
     max-height: 0;
-    /* because now we can not see the text cause the hight is 0 */
+
     overflow: hidden;
-    /* cutting what didnt feet */
+
     transition: max-height 0.5s ease;
-    /* that why I have smoothy effect */
+
     background: var(--os-white);
     border-radius: 0;
     padding: 0 10px;
@@ -373,7 +340,6 @@ footer a {
     border: 3px solid var(--os-black);
 }
 
-/*=================Warning Buttons======================*/
 .buttons {
     padding-top: 13px;
 }
@@ -394,11 +360,8 @@ footer a {
     background-color: var(--os-yellow);
 }
 
+/* Info and About panels */
 
-/*==========================INFO INFO IUNFO INFO INFO INFO INFO ==============================*/
-/* ===================== data.html and about.html - window sections ====================*/
-/* This is for data and about pages. I keep same design here to avoid repeating CSS */
-/* I added about ids here too because I want same OS window design on about page */
 #dataIntro,
 #dataControls,
 #dataStats,
@@ -447,8 +410,6 @@ footer a {
     content: "SUBMARINE_TEMPLATE.HBS";
 }
 
-/* ===================== about.html - same window design but another page ====================*/
-/* These before names are just like fake file names on my page */
 #aboutIntro::before {
     content: "ABOUT_PROJECT.TXT";
 }
@@ -461,9 +422,8 @@ footer a {
     content: "COMMENTS_TEMPLATE.HBS";
 }
 
-/* ===================== data.html - Form and tools ====================*/
-/* Form is visible now and JS uses it for add/search/sort/reset */
-/**/
+/* Forms and data controls */
+
 .dataForm,
 .dataTools,
 .commentForm {
@@ -512,9 +472,9 @@ footer a {
 .wideInput {
     min-width: min(420px, 100%);
 }
-/*==================TOTAL STATS TOTAL STATS TOTALS STATS==========================================*/
-/* ===================== data.html - calculated stats from JS ====================*/
-/* this is not typed manually, JS changes numbers after add/delete/reset */
+
+/* Submarine statistics */
+
 .statsBox {
     display: flex;
     flex-wrap: wrap;
@@ -534,9 +494,8 @@ footer a {
     color: var(--os-yellow);
 }
 
-/* ===================== data.html - Submarine cards from Handlebars ====================*/
-/* These cards are created from JS array, not typed manually in HTML */
-/*Just took the same template as for crew array on main page*/
+/* Submarine cards */
+
 .dataCards {
     display: flex;
     flex-wrap: wrap;
@@ -556,7 +515,6 @@ footer a {
     font-size: 16px;
 }
 
-/* This button is made by Handlebars inside each data card, JS uses it for delete */
 .deleteSubmarineButton {
     margin-top: 10px;
 }
@@ -565,15 +523,12 @@ footer a {
     color: var(--os-white);
 }
 
-/*==========================ABOUT ABOUT ABOUT ABOUT ==============================*/
-/*  about page JS interactions and Handlebars comments */
-/* Carousel */
-/* This box limits carousel width, because full page image was too big */
+/* Photo carousel */
+
 .carouselBox {
     max-width: 760px;
     margin: 0 auto;
 }
-
 
 #carouselCounter {
     padding: 10px;
@@ -582,7 +537,7 @@ footer a {
     border: 3px solid var(--os-white);
 }
 
-  /* Image has fixed height so page is not jumping when next photo has another size */
+/* Keep the carousel height stable when switching photos. */
 #carouselImage {
     width: 100%;
     height: 430px;
@@ -592,7 +547,7 @@ footer a {
     box-shadow: 5px 5px 0 var(--os-cyan);
 }
 
-/* Comment cards are from Handlebars template, not hard coded in normal HTML */
+/* Captain comments */
 .commentCards {
     display: flex;
     flex-wrap: wrap;
@@ -601,7 +556,6 @@ footer a {
     margin-top: 18px;
 }
 
-/* I keep comment card similar to submarine card so design is same */
 .commentCard {
     width: 290px;
     padding: 14px;
@@ -614,7 +568,7 @@ footer a {
     font-size: 16px;
 }
 
-/* ===================== ALL PAGES - Mobile layout ===================== */
+/* Mobile layout */
 @media (max-width: 700px) {
     header {
         justify-content: center;
