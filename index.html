@@ -4,12 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home - Barotrauma</title>
-    <!-- AOS plugin css is here so scroll animation can work on home page too -->
+    <title>Home - Barotrauma Web</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
     <link rel="stylesheet" href="assets/css/styles.css">
 </head>
-
 
 <body>
     <header>
@@ -22,17 +20,12 @@
     </header>
 
     <main>
-
-        <!--======================SECTION 1=============================-->
-        <!-- 1 General info of web content ; 1st section of page -->
         <section id="homeBarotrauma" data-aos="fade-up">
             <h1>Barotrauma</h1>
             <h2 id="typeEffect"></h2>
             <p></p>
         </section>
 
-        <!--======================SECTION 2=============================-->
-        <!-- 2 Reactor check ; JavaScript button interaction -->
         <section id="reactorCheck" data-aos="fade-up">
             <h2>REACTOR CHECK</h2>
             <p id="reactorStatus">Reactor is waiting for the engineer.</p>
@@ -44,51 +37,44 @@
             <button class="reactorButton" id="reactorButton" type="button">Run Check</button>
         </section>
 
-        <!--======================SECTION 3=============================-->
-        <!-- 3 Crew cards ; rendered from JS array with Handlebars -->
         <section id="crew" data-aos="fade-up">
             <h2 class="CREW">CREW</h2>
 
-            <div id="crewoutput"></div> <!-- Output for my cards from JS -->
+            <div id="crewoutput"></div>
 
-            <!-- Container for my Template  // Took it from practical Week 6-->
+            <!-- Crew template adapted from the Week 6 practical. -->
             <script id="tookWeek6" type="text/x-handlebars-template">
+                <div class="profile">
+                    <div class="UIcrew cardsUI">
+                        {{#each this}}
+                            <div class="crewCard" data-aos="zoom-in">
+                                <div class="crewCardHeader">
+                                    <span class="crewFileLabel">CREW_FILE</span>
+                                    <span class="crewSignal">ACTIVE</span>
+                                </div>
 
-            <div class="profile">
-                <div class="UIcrew cardsUI"> <!-- 2 classes-->
-                    {{#each this}} <!-- take each element from existing array [ Not adjustable ]-->
-                    <!-- This card is still made by Handlebars -->
-                    <div class="crewCard" data-aos="zoom-in">
-                        <div class="crewCardHeader">
-                            <span class="crewFileLabel">CREW_FILE</span>
-                            <span class="crewSignal">ACTIVE</span>
-                        </div>
+                                <div class="crewPhotoFrame">
+                                    <img src="{{image}}" alt="{{nickname}}">
+                                </div>
 
-                        <div class="crewPhotoFrame">
-                            <img src="{{image}}" alt="{{nickname}}">
-                        </div>
+                                <div class="cardContent">
+                                    <h3><b>{{nickname}}</b></h3>
+                                    <p class="crewRole">{{role}}</p>
+                                    <p class="cardunderinfotext crewInfo">{{info}}</p>
 
-                        <div class="cardContent">
-                            <h3><b>{{nickname}}</b></h3>
-                            <p class="crewRole">{{role}}</p>
-                            <p class="cardunderinfotext crewInfo">{{info}}</p>
-
-                            <div class="crewCardFooter">
-                                <span>EUROPA CREW</span>
-                                <span>OK</span>
+                                    <div class="crewCardFooter">
+                                        <span>EUROPA CREW</span>
+                                        <span>OK</span>
+                                    </div>
+                                </div>
                             </div>
-                        </div>
+                        {{/each}}
                     </div>
-                    {{/each}} <!-- Stop Running array -->
                 </div>
-            </div>
             </script>
         </section>
 
-        <!--======================SECTION 4=============================-->
-        <!-- 4 Warning section ; 4th section of page -->
         <section id="warning" data-aos="fade-up">
-
             <div class="infoHideShow">
                 <h1>! WARNING !</h1>
 
@@ -103,18 +89,19 @@
                     <button class="warningButton" id="showButton" type="button">Show</button>
                     <button class="warningButton" id="hideButton" type="button">Hide</button>
                 </div>
-
             </div>
         </section>
-
     </main>
 
     <footer>
-        <p><a href="https://safrolo.com/" target="_blank" rel="noopener noreferrer">Safrolomancer</a> | <a href="https://github.com/Safrolomancer" target="_blank" rel="noopener noreferrer">GitHub</a> | JavaScript Assignment Matvii Krylov</p>
+        <p>
+            <a href="https://safrolo.com/" target="_blank" rel="noopener noreferrer">Safrolomancer</a> |
+            <a href="https://github.com/Safrolomancer" target="_blank" rel="noopener noreferrer">GitHub</a> |
+            JavaScript Assignment Matvii Krylov
+        </p>
     </footer>
-    <!-- Referenced to [ Week 6 ]  Lab number 2 -->
+    <!-- Handlebars reference from Week 6, Lab 2. -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/handlebars.js/4.7.8/handlebars.min.js"></script>
-    <!-- AOS plugin js. My script.js starts it if window.AOS exists -->
     <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
     <script src="assets/js/script.js"></script>
 </body>
