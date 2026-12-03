@@ -32,4 +32,4 @@ Open [localhost:8000](http://localhost:8000/). The page loads Handlebars and AOS
 
 ## Author
 
-Matvii Krylov ([Safrolomancer on GitHub](https://github.com/Safrolomancer), [personal site](https://safrolo.com/)).
+Matvii Krylov ([Safrolomancer on GitHub](https://github.com/Safrolomancer)).
