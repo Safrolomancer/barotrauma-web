@@ -18,7 +18,7 @@ HTML5, CSS3, and vanilla JavaScript. Handlebars 4.7.8 renders the cards, and AOS
 
 ## Live demo
 
-[Barotrauma Web on GitHub Pages](https://safrolomancer.github.io/barotrauma-web/) is pending publication under the proposed repository name.
+[Open Barotrauma Web on Netlify](https://courageous-duckanoo-4b3441.netlify.app/).
 
 ## Run locally
 
