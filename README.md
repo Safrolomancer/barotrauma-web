@@ -1,4 +1,4 @@
-# Website Developmnet [ 2 ] Assignment [ 20118691 ]
+# Website Developmnet [ 2 ] Assignment
 
 A multi-page JavaScript assignment website based on the game **Barotrauma**.  
 The project demonstrates JavaScript interactivity, dynamic data rendering, arrays and objects, filtering, sorting, localStorage, Handlebars templates, and a third-party JavaScript plugin.
