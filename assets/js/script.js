@@ -74,21 +74,21 @@ const crew = [    //have created array for nickanmes, mages and roles
 { 
     "nickname": "ChiWaWa",
     "role": "Medic-Clown",
-    "image": "images/ChiWaWa.png",
+    "image": "assets/images/crew-chiwawa-medic-clown.png",
     "info": "A quack doctor who starts crying when he runs out of morphine. He only treats patients when he's in the mood."
 },
 
 { 
     "nickname": "Safrolomancer",
     "role": "Coalition Admiral",
-    "image": "images/Safrolo.png",
+    "image": "assets/images/crew-safrolomancer-admiral.png",
     "info": "The team captain is mentally unstable. He starts to panic when he doesn't have a firearm with him."
 },
 
 { 
     "nickname": "Registem",
     "role": "Veteran Coalition Mechanic",
-    "image": "images/Registem.png",
+    "image": "assets/images/crew-registem-mechanic.png",
     "info": "A mechanic who serves as a dispatcher, medic, captain, engineer, security officer, pharmacist, electrician, prisoner, and assistant. Earns 4 credits for missions worth 9,000 credits"
 },
 ];
@@ -441,48 +441,48 @@ if (carouselImage && carouselCounter && previousPhoto && nextPhoto) {
     let carouselPhotos = [
         {
             "number": 1,
-            "src": "images/7.png",
-            "alt": "Barotrauma numbered photo 1"
+            "src": "assets/images/submarine-compartment-hud.png",
+            "alt": "Submarine compartment with the gameplay interface visible"
         },
         {
             "number": 2,
-            "src": "images/2.avif",
-            "alt": "Barotrauma numbered photo 2"
+            "src": "assets/images/navigation-sonar.avif",
+            "alt": "Submarine navigation sonar and controls"
         },
         {
             "number": 3,
-            "src": "images/3.jpg",
-            "alt": "Barotrauma numbered photo 3"
+            "src": "assets/images/multi-deck-submarine.jpg",
+            "alt": "Cross-section of a multi-deck submarine"
         },
         {
             "number": 4,
-            "src": "images/4.avif",
-            "alt": "Barotrauma numbered photo 4"
+            "src": "assets/images/submarine-garden.avif",
+            "alt": "Plants growing inside a submarine compartment"
         },
         {
             "number": 5,
-            "src": "images/5.webp",
-            "alt": "Barotrauma numbered photo 5"
+            "src": "assets/images/submarine-corridor.webp",
+            "alt": "Crew member standing in a submarine corridor"
         },
         {
             "number": 6,
-            "src": "images/6.avif",
-            "alt": "Barotrauma numbered photo 6"
+            "src": "assets/images/equipment-lockers.avif",
+            "alt": "Crew member beside yellow equipment lockers"
         },
         {
             "number": 7,
-            "src": "images/1.jpg",
-            "alt": "Barotrauma numbered photo 7"
+            "src": "assets/images/divers-in-ice-cavern.jpg",
+            "alt": "Divers in a dark ice cavern"
         },
         {
             "number": 8,
-            "src": "images/8.png",
-            "alt": "Barotrauma numbered photo 8"
+            "src": "assets/images/captain-with-display.png",
+            "alt": "Captain holding a display in front of a wall of photos"
         },
         {
             "number": 9,
-            "src": "images/9.jpeg",
-            "alt": "Barotrauma numbered photo 9"
+            "src": "assets/images/submarine-locker-room.jpeg",
+            "alt": "Crew in a submarine compartment with red and green lockers"
         }
     ];
 

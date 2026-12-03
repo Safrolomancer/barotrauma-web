@@ -28,13 +28,6 @@ body {
         linear-gradient(90deg, rgba(255, 255, 255, 0.2) 1px, transparent 1px);
     background-size: 28px 28px;
 
-    /* background-image: url("../images/backphoto.jpg");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    Do not change ; make view point = hight of page window 8
-    min-height: 100vh; */
-
     color: var(--os-black);
     font-family: "Courier New", Courier, monospace;
     display: flex;
@@ -71,9 +64,6 @@ header {
     padding: 8px;
     width: 100%;
     /* Do not change. Not breaking border for nav */
-
-    /*Why do I have infinit amount of phtos here?
-    background-image: url("../images/updHeader.jpeg"); */
 }
 
 nav {
